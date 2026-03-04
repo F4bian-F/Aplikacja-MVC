@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\entities\\gryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\entities\\gryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\controllers\\grycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\controllers\\grycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\views\\gry\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\views\\gry\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\views\\gry\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\views\\gry\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\prostaaplikacja.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\prostaaplikacja.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|c:\\users\\fabia\\desktop\\praktyki\\prostaaplikacjamvc\\prostaaplikacja\\prostaaplikacja.mvc\\migrations\\20260304224309_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81CF44A2-8E25-420C-BDF2-DA2E49B93FBE}|ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj|solutionrelative:prostaaplikacja.mvc\\migrations\\20260304224309_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T23:00:21.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Gry\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Views\\Gry\\Create.cshtml",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Gry\\Create.cshtml",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Views\\Gry\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T22:56:38.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Gry\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Views\\Gry\\Index.cshtml",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Views\\Gry\\Index.cshtml",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Views\\Gry\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T22:52:24.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GryController.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Controllers\\GryController.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Controllers\\GryController.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Controllers\\GryController.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Controllers\\GryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:49:35.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260304224309_Init.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Migrations\\20260304224309_Init.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Migrations\\20260304224309_Init.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Migrations\\20260304224309_Init.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Migrations\\20260304224309_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:43:09.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Entities\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Entities\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Entities\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Entities\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:31:07.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GryEntity.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Entities\\GryEntity.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Entities\\GryEntity.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Entities\\GryEntity.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Entities\\GryEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:59:25.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProstaAplikacja.MVC.csproj",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\ProstaAplikacja.MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T19:57:01.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:53:59.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Program.cs",
+              "RelativeDocumentMoniker": "ProstaAplikacja.MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\fabia\\Desktop\\Praktyki\\ProstaAplikacjaMVC\\ProstaAplikacja\\ProstaAplikacja.MVC\\Program.cs",
+              "RelativeToolTip": "ProstaAplikacja.MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:52:09.972Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
